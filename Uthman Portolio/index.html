@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Uthman Ajagbe - Frontend Developer | Digital Projects & Community Growth">
+    <title>Uthman Ajagbe (Flacko) - Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========================================
+         HEADER / NAVIGATION
+         ======================================== -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <a href="#home" class="logo-text">Uthman Ajagbe</a>
+            </div>
+
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav__link">Home</a>
+                <a href="#about" class="nav__link">About</a>
+                <a href="#resume" class="nav__link">Resume</a>
+                <a href="#what-i-do" class="nav__link">What I Do</a>
+                <a href="#work" class="nav__link">Work</a>
+                <a href="#contact" class="nav__link">Contact</a>
+            </nav>
+
+            <div class="header__controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================
+         MOBILE MENU OVERLAY
+         ======================================== -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu__close" id="mobileMenuClose">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <nav class="mobile-menu__nav">
+            <a href="#home" class="mobile-menu__link">Home</a>
+            <a href="#about" class="mobile-menu__link">About</a>
+            <a href="#resume" class="mobile-menu__link">Resume</a>
+            <a href="#what-i-do" class="mobile-menu__link">What I Do</a>
+            <a href="#work" class="mobile-menu__link">Work</a>
+            <a href="#contact" class="mobile-menu__link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- ========================================
+         HERO SECTION
+         ======================================== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <h1 class="hero__name">Uthman Ajagbe <span class="hero__nickname">(Flacko)</span></h1>
+                    <p class="hero__title">Frontend Developer</p>
+                    <p class="hero__intro">A frontend developer with experience in digital projects, social media management, and project coordination. Building useful things that people actually use.</p>
+
+                    <!-- Skills Area -->
+                    <div class="hero__skills">
+                        <div class="skills-group">
+                            <p class="skills-label">Frontend Stack:</p>
+                            <div class="skills-list">
+                                <span class="skill-tag">HTML</span>
+                                <span class="skill-tag">CSS</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">Bootstrap</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-group">
+                            <p class="skills-label">Exploring:</p>
+                            <div class="skills-list">
+                                <span class="skill-tag skill-tag--secondary">React</span>
+                                <span class="skill-tag skill-tag--secondary">Tailwind CSS</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-group">
+                            <p class="skills-label">Tools:</p>
+                            <div class="skills-list">
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">GitHub</span>
+                                <span class="skill-tag">VS Code</span>
+                                <span class="skill-tag">Vite</span>
+                                <span class="skill-tag">Vercel</span>
+                                <span class="skill-tag">React Router</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="hero__buttons">
+                        <button class="btn btn--primary" id="viewWorkBtn">View My Work</button>
+                        <button class="btn btn--secondary" id="letsTalkBtn">Let's Work Together</button>
+                    </div>
+                </div>
+
+                <div class="hero__image-area">
+                    <div class="hero__image-wrapper">
+                       
+                        <img src="/assets/images/profile.jpg" alt="Uthman Ajagbe" class="hero__image">
+                        <div class="hero__badge">
+                            <div class="badge-content">
+                                <p class="badge-number">4+</p>
+                                <p class="badge-text">Years<br>Digital<br>Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         QUICK STATS SECTION
+         ======================================== -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats__grid">
+                <div class="stat-card">
+                    <p class="stat-number" data-target="10">0</p>
+                    <p class="stat-label">Projects &<br>Digital Work</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-number" data-target="20">0</p>
+                    <p class="stat-label">K+ Community<br>Members Managed</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-number" data-target="4">0</p>
+                    <p class="stat-label">Years in<br>Digital Work</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-number" data-target="1">0</p>
+                    <p class="stat-label">Campus<br>Product Built</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         WHAT I DO SECTION
+         ======================================== -->
+    <section class="what-i-do" id="what-i-do">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">WHAT I DO</p>
+                <h2 class="section-title">How I Can Help</h2>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"></path>
+                            <polyline points="10 17 14 13 10 9"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Frontend Development</h3>
+                    <p class="service-description">Building responsive and practical web interfaces with HTML, CSS, JavaScript and Bootstrap, while continuing to explore modern tools such as React and Tailwind CSS.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14z"></path>
+                            <path d="M7 10h10M7 14h10M7 18h4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Project Management</h3>
+                    <p class="service-description">Helping plan, coordinate and move digital projects from ideas to execution while keeping communication, tasks and priorities organized.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            <circle cx="9" cy="10" r="1"></circle>
+                            <circle cx="12" cy="10" r="1"></circle>
+                            <circle cx="15" cy="10" r="1"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Social Media Management</h3>
+                    <p class="service-description">Managing social presence, content and community growth with a focus on consistent communication, audience engagement and building an active online presence.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Creative & Technical Writing</h3>
+                    <p class="service-description">Writing clear technical and creative content for digital products, communities and online audiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         ABOUT SECTION
+         ======================================== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">ABOUT ME</p>
+                <h2 class="section-title">Building, Learning and Creating With Purpose</h2>
+            </div>
+
+            <div class="about__content">
+                <div class="about__text">
+                    <p>I'm a Computer Science student at the Federal University Oye-Ekiti with a growing focus on frontend development. My interest in technology started from learning how websites work and has grown through building projects and gaining practical experience.</p>
+
+                    <p>During my first SIWES at HIIT, I strengthened my foundation in HTML, CSS, Bootstrap and JavaScript. Since then, I've continued building projects and exploring technologies such as React and Tailwind CSS.</p>
+
+                    <p>Outside development, I have spent the past four years working in social media management, community growth and project coordination. These experiences have taught me how to communicate clearly, work with teams, manage projects and understand what makes digital products useful to the people they are built for.</p>
+
+                    <p>I'm always looking for opportunities to learn, build, and work with people who are creating something meaningful.</p>
+                </div>
+
+                <div class="about__info">
+                    <div class="about__image-area">
+                        
+                        <img src="/assets/images/profile.jpg" alt="Uthman Ajagbe" class="about__image">
+                    </div>
+
+                    <div class="about__details">
+                        <div class="about-item">
+                            <p class="about-item__label">Education</p>
+                            <p class="about-item__value">Federal University Oye-Ekiti</p>
+                            <p class="about-item__subtext">Computer Science</p>
+                            <p class="about-item__subtext">Expected Graduation: 2027</p>
+                        </div>
+
+                        <div class="about-item">
+                            <p class="about-item__label">SIWES Background</p>
+                            <p class="about-item__value">HIIT</p>
+                            <p class="about-item__subtext">Frontend Development</p>
+                        </div>
+
+                        <div class="about-item">
+                            <p class="about-item__label">Core Skills</p>
+                            <div class="about-skills">
+                                <span class="about-skill">HTML</span>
+                                <span class="about-skill">CSS</span>
+                                <span class="about-skill">Bootstrap</span>
+                                <span class="about-skill">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PROJECTS / SELECTED WORK SECTION
+         ======================================== -->
+    <section class="work" id="work">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">SELECTED WORK</p>
+                <h2 class="section-title">Things I've Built</h2>
+            </div>
+
+            <!-- PROJECT 1: FUOYE Smart Campus -->
+            <div class="project-showcase">
+                <div class="project-images">
+                    <div class="project-gallery">
+                        <img src="/assets/images/fuoye-1.png" alt="FUOYE Smart Campus - Screenshot 1" class="project-gallery__image">
+                        
+                    </div>
+                    <div class="project-gallery-secondary">
+                        <img src="/assets/images/fuoye-2.png" alt="FUOYE Smart Campus - Screenshot 2" class="project-gallery__image--small">
+                        
+                        <img src="/assets/images/fuoye-3.png" alt="FUOYE Smart Campus - Screenshot 3" class="project-gallery__image--small">
+                        
+                    </div>
+                </div>
+
+                <div class="project-info">
+                    <h3 class="project-title">FUOYE Smart Campus Management System</h3>
+                    <p class="project-description">A frontend web application designed for Federal University Oye-Ekiti to make it easier for students to find available hostels, view hostel information and book campus spaces such as classrooms.</p>
+                    <p class="project-description">The project was created to reduce the stress of searching for suitable accommodation and managing campus spaces manually.</p>
+
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <p class="detail-label">My Role</p>
+                            <p class="detail-value">Frontend Developer / Project Builder</p>
+                        </div>
+                        <div class="detail-item">
+                            <p class="detail-label">Technologies</p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Tailwind CSS</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <p class="detail-label">Note</p>
+                            <p class="detail-value detail-value--note">This project was taken in by my supervisor as a use case to further develop the idea for wider use across the school.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-links">
+                        
+                        <a href="https://github.com/flackodgoat/fuoye-smart-campus-management-system" class="btn btn--tertiary" target="_blank" rel="noopener">
+                            GitHub
+                        </a>
+                        
+                        <a href="https://fuoye-smart-campus-management-syste.vercel.app/login" class="btn btn--tertiary" target="_blank" rel="noopener">
+                            Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 2: Artist Portfolio -->
+            <div class="project-showcase project-showcase--alternate">
+                <div class="project-images">
+                    <div class="project-gallery-artist">
+                        <img src="/assets/images/artist-site.png" alt="Artist Portfolio Website - Screenshot 1" class="project-gallery__image">
+                      
+                             
+                    </div>
+                  
+                </div>
+
+                <div class="project-info">
+                    <h3 class="project-title">Artist Registration & Onboarding Website</h3>
+                    <p class="project-description">A responsive artist registration platform designed to allow artists to submit their details and register their profiles online through a simple and user-friendly form.
+
+I handled the frontend structure, layout, responsive design and form experience, with Formspree integrated to collect and deliver submitted registration details without requiring a custom backend</p>
+                    <p class="project-description">Built with a user-friendly frontend implementation to ensure excellent experience across all devices.</p>
+
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <p class="detail-label">Focus Areas</p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">Responsive Design</span>
+                                <span class="tech-badge">Frontend</span>
+                                <span class="tech-badge">Clean UI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-links">
+                       
+                        <a href="https://emirecord.com/" class="btn btn--tertiary" target="_blank" rel="noopener">
+                            Live Website
+                        </a>
+                       
+                        <a href="https://github.com/flackodgoat/Music-artist-application" class="btn btn--tertiary" target="_blank" rel="noopener">
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         EXPERIENCE SECTION
+         ======================================== -->
+    <section class="experience" id="resume">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">PROFESSIONAL EXPERIENCE</p>
+                <h2 class="section-title">My Experience</h2>
+            </div>
+
+            <div class="experience-timeline">
+                <!-- SOON SVM -->
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-title">SOON SVM</h3>
+                        <p class="experience-role">Africa Growth Lead</p>
+                        <p class="experience-date">July 2025 – April 2026</p>
+                    </div>
+                    <p class="experience-description">Worked on growing the project's presence across Africa through community engagement, content, partnerships and online activities. Contributed to audience growth and helped strengthen the project's visibility within the ecosystem.</p>
+                    
+                    <div class="experience-gallery">
+                        
+                        <img src="/assets/images/soon1.jpg" alt="SOON SVM Experience 1" class="exp-image">
+                        
+                        <img src="/assets/images/soon2.jpg" alt="SOON SVM Experience 2" class="exp-image">
+                        
+                        <img src="/assets/images/soon3.jpg" alt="SOON SVM Experience 3" class="exp-image">
+                       
+                        <img src="/assets/images/soon4.jpg" alt="SOON SVM Experience 4" class="exp-image">
+                    </div>
+
+                    <div class="experience-proof">
+                        
+                        <a href="https://x.com/flackodgoat/status/1999727274480824741?s=46" class="proof-link" target="_blank" rel="noopener">
+                            VIEW PROOF → On X
+                        </a>
+                    </div>
+                </div>
+
+                <!-- COSMIC CLASH -->
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-title">COSMIC CLASH</h3>
+                        <p class="experience-role">Ambassador / Community Coordinator</p>
+                        <p class="experience-date">October 2025 – January 2026</p>
+                    </div>
+                    <p class="experience-description">Supported community activities, communication and engagement while helping coordinate ambassador-related activities around the project.</p>
+                    
+                  
+
+                    <div class="experience-proof">
+                        
+                        <a href="https://x.com/flackodgoat/status/1994409642860900691?s=46" class="proof-link" target="_blank" rel="noopener">
+                            VIEW PROOF → On X
+                        </a>
+                    </div>
+                </div>
+
+                <!-- OG JOURNAL -->
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-title">OG JOURNAL</h3>
+                        <p class="experience-role">Social Media Manager</p>
+                        <p class="experience-date">August 2025 – January 2026</p>
+                    </div>
+                    <p class="experience-description">Managed social media activities and contributed to building the brand's online presence through consistent content, audience engagement and community-focused communication.</p>
+                    
+                    
+
+                    <div class="experience-proof">
+                       
+                        <a href="https://t.me/flackdhopof/124" class="proof-link" target="_blank" rel="noopener">
+                            VIEW PROOF → On X
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PEXL WORLD -->
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-title">PEXL WORLD</h3>
+                        <p class="experience-role">Social Media Manager & Project Manager</p>
+                        <p class="experience-date">February 2026 – June 2026</p>
+                    </div>
+                    <p class="experience-description">Worked across social media and project coordination, helping manage content, communication, community activities and project execution while working with the wider team to move ideas forward.</p>
+                    
+                    <div class="experience-gallery">
+                       
+                        <img src="/assets/images/pexl1.jpg" alt="PEXL World Experience 1" class="exp-image">
+                        
+                        <img src="/assets/images/pexl2.jpg" alt="PEXL World Experience 2" class="exp-image">
+                       
+                        <img src="/assets/images/pexl3.jpg" alt="PEXL World Experience 3" class="exp-image">
+                    </div>
+
+                    <div class="experience-proof">
+                        
+                        <a href="https://x.com/flackodgoat/status/2045259350902501459?s=46" class="proof-link" target="_blank" rel="noopener">
+                            VIEW PROOF → On X
+                        </a>
+                    </div>
+                </div>
+
+                <!-- ORIGO -->
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-title">ORIGO</h3>
+                        <p class="experience-role">Ambassador</p>
+                        <p class="experience-date">July 2025 – December 2025</p>
+                    </div>
+                    <p class="experience-description">Supported and represented the ORIGO project within the community and ecosystem.</p>
+                </div>
+
+                <!-- HAVEN 1 -->
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-title">HAVEN 1</h3>
+                        <p class="experience-role">Ambassador</p>
+                        <p class="experience-date">January 2025 – October 2025</p>
+                    </div>
+                    <p class="experience-description">Supported and represented the HAVEN 1 project within the community and ecosystem.</p>
+                </div>
+            </div>
+
+            <!-- Download Resume Button -->
+            <div class="resume-download">
+               
+                <a href="/assets/resume/Ajagbe_Uthman_Alade_CV_2_Page.pdf" class="btn btn--primary" download>
+                    Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CONTACT SECTION
+         ======================================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">CONTACT</p>
+                <h2 class="section-title">Let's Build Something Together</h2>
+                <p class="section-subtitle">Have a project, opportunity or idea in mind? I'd be happy to hear about it.</p>
+            </div>
+
+            <div class="contact__content">
+                <!-- Contact Form -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                        <span class="form-error" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                        <span class="form-error" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" class="form-input form-textarea" rows="5" required></textarea>
+                        <span class="form-error" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--large">Send Message</button>
+                    <p class="form-success" id="formSuccess" style="display: none;">Thank you! Your message has been received. I'll get back to you soon.</p>
+                </form>
+
+                <!-- Contact Links -->
+                <div class="contact-links">
+                    <p class="contact-links__label">Or connect directly:</p>
+                    <div class="contact-links__grid">
+                       
+                        <a href="uthmanajagbe8@gmail.com" class="contact-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>Email</span>
+                        </a>
+                        
+                        <a href="https://github.com/flackodgoat" class="contact-link" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                     
+                        <a href="https://www.linkedin.com/in/uthman-ajagbe-7ab0a7384" class="contact-link" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+                       
+                        <a href="https://x.com/flackodgoat?s=11" class="contact-link" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 9-2 9-2z"></path>
+                            </svg>
+                            <span>X (Twitter)</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <p class="footer__name">Uthman Ajagbe (Flacko)</p>
+                    <p class="footer__title">Frontend Developer</p>
+                    <p class="footer__tagline">Building useful things people actually use.</p>
+                </div>
+
+                <div class="footer__links">
+                    
+                    <a href="uthmanajagbe8@gmail.com" target="_blank" rel="noopener">Email</a>
+                   
+                    <a href="https://github.com/flackodgoat" target="_blank" rel="noopener">GitHub</a>
+                  
+                    <a href="https://www.linkedin.com/in/uthman-ajagbe-7ab0a7384" target="_blank" rel="noopener">LinkedIn</a>
+                  
+                    <a href="https://x.com/flackodgoat?s=11" target="_blank" rel="noopener">X</a>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Uthman Ajagbe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
